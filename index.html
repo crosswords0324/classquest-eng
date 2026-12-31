@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassQuest 영어 — 중3 퀴즈 · 과제 · 진도 관리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" data-nav="home" aria-label="홈으로 이동">
+        <span class="brand-badge">EN</span>
+        <span class="brand-text">
+          <strong>ClassQuest 영어</strong>
+          <small>중3 퀴즈 · 진도 · 과제 관리</small>
+        </span>
+      </button>
+
+      <nav class="mode-switch" aria-label="화면 모드 전환">
+        <button type="button" class="mode-btn" data-nav="home">홈</button>
+        <button type="button" class="mode-btn" data-nav="student">학생용 퀴즈</button>
+        <button type="button" class="mode-btn" data-nav="teacher">교사용 관리</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app-container" aria-live="polite"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="footer-status">ClassQuest 영어 · Supabase 실시간 클라우드 연동</span>
+      <span class="footer-note">학생 배포용 주소: student.html (교사용 화면 숨김 · 서버 채점)</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="storage.js"></script>
+  <script src="cloud.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
