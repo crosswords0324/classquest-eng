@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassQuest 영어 — 학생용 퀴즈</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="student-only-mode">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" style="cursor: default;">
+        <span class="brand-badge">EN</span>
+        <span class="brand-text">
+          <strong>ClassQuest 영어</strong>
+          <small>중3 영어 복습 퀴즈</small>
+        </span>
+      </div>
+      <span class="badge badge-teal">학생용</span>
+    </div>
+  </header>
+
+  <main id="app" class="app-container" aria-live="polite"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>ClassQuest 영어 · 중3 복습 퀴즈</span>
+      <span>문제를 푼 뒤에는 해설을 꼭 확인해 보세요.</span>
+    </div>
+  </footer>
+
+  <script>
+    window.APP_MODE = "student";
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="storage.js"></script>
+  <script src="cloud.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
