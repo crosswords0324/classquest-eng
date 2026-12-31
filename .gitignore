@@ -1,0 +1,6 @@
+# 학생 개인정보 및 로컬 샘플 정답 파일 보호
+data.js
+*.csv
+classquest_backup_*.json
+.env
+.env.*
